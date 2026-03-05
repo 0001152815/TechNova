@@ -1,0 +1,91 @@
+/* Reset básico */
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Container central */
+.container{
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+header{
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px;
+}
+
+/* Título */
+h1{
+    margin: 0;
+}
+
+/* Menu */
+nav ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+/* Sections */
+section{
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Imagem */
+img{
+    margin-top: 10px;
+    max-width: 100%;
+}
+
+/* Tabela */
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Formulário */
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea{
+    padding: 8px;
+}
+
+/* Botão */
+button{
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
